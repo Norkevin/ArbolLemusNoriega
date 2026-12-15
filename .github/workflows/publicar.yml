@@ -19,8 +19,8 @@ jobs:
     steps:
       - name: Verificar la edición familiar
         run: |
-          curl -fsSL --retry 3 'https://lemus-noriega.racing-gem-8970.chatgpt.site/descargas/album.zip?v=d8c5011' -o album.zip
-          echo 'adeac04fb095f70190029cff2d7b9c1e1db5b324dd5184c4868c41c23196f3ed  album.zip' | sha256sum -c -
+          curl -fsSL --retry 3 'https://lemus-noriega.racing-gem-8970.chatgpt.site/descargas/album.zip?v=132fa7c' -o album.zip
+          echo '2dea17aba52ca0a164f2e12763f4d51ad0b6c20fec3a84f8d216663de509d042  album.zip' | sha256sum -c -
           unzip -q album.zip -d public
           test -s public/index.html
       - uses: actions/upload-pages-artifact@v4
